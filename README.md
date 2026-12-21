@@ -1,9 +1,9 @@
 # Hi, I'm SAHIL CHAVAN👋
 
-![Visitor Count](https://visitor-badge.laobi.icu/badge?page_id=AmarDahiwalkar.AmarDahiwalkar)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/amar-dahiwalkar)
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AmarDahiwalkar)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amardahiwalkar007@gmail.com)
+![Visitor Count](https://visitor-badge.laobi.icu/badge?page_id=saahilch)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sahilchavan)
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saahilch)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saahilc24@gmail.com)
 
 ☁️ AWS DevOps Engineer with 4+ years of experience automating cloud infrastructure, building CI/CD pipelines, and shipping reliable deployments. Terraform • Docker • Kubernetes • Jenkins | AWS Certified Solutions Architect 🏅 | Pune 🇮🇳
 
@@ -89,7 +89,7 @@
 
 ## 🏅 Certifications
 
-[![AWS Certified Solutions Architect](https://images.credly.com/size/150x150/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png)](https://www.credly.com/earner/earned/badge/c58a3b95-aaba-44e2-82d2-09f403f3d378)
+[![AWS Certified Solutions Architect](https://images.credly.com/size/150x150/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png)](https://www.credly.com/earne)
 
 ✅ **AWS Certified Solutions Architect – Associate (SAA-C03)** — Valid till 2029
 
@@ -98,9 +98,9 @@
 ## 📫 Connect With Me
 
 <p align="left">
-  <a href="mailto:amardahiwalkar007@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/amar-dahiwalkar"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/AmarDahiwalkar"><img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="mailto:saahilc24@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/sahilc"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://github.com/saahilch"><img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
 
 📍 Pune, India | 📞 +91-9623032135
